@@ -28,7 +28,7 @@ export default function ProjectTabs({ project, prdContent }: ProjectTabsProps) {
     {
       value: "metrics",
       label: "Metrics",
-      content: <MetricsTab metrics={project.metrics} status={project.status} />,
+      content: <MetricsTab metrics={project.metrics} status={project.status} slug={project.slug} />,
     },
     {
       value: "version-history",
